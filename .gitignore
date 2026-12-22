@@ -1,0 +1,16 @@
+# Java compiled files
+*.class
+out/
+
+# MySQL credentials
+.env
+*.properties
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+students.txt
+# MySQL Connector JAR
+lib/*.jar
